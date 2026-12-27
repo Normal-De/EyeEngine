@@ -4,7 +4,7 @@ An interactive eye wallpaper that actually watches your mouse. Pick an eye style
 
 ## Features
 
-- 4 different eye styles: Floating Eyeball, Human Eye, Cybernetic and Supernatural
+- 4 or more different types of styles
 - Real-time mouse tracking
 - Customizable colors, effects, glow, particles and eye behavior
 - Save your own configurations and come back to them later
